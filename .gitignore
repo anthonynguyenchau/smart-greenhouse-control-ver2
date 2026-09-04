@@ -1,0 +1,62 @@
+# ============================================================
+
+# Smart Greenhouse Control - Git Ignore
+
+# ============================================================
+
+# Secrets / local environment
+
+.env
+.env.*
+
+# University reports / presentations
+
+*.pdf
+*.docx
+*.pptx
+
+# Legacy greenhouse architecture
+
+greenhouse/
+smart_planter_server.py
+weather_dashboard_flow.json
+requirements.txt
+
+# Legacy datasets
+
+*.csv
+
+# Old development / conversation files
+
+conversation_history.json
+plant.txt
+simulation.txt
+
+# Old standalone screenshot
+
+Screenshot 2024-10-16 162825.png
+
+# Python generated files
+
+**pycache**/
+*.pyc
+*.pyo
+
+# Arduino / IDE files
+
+.vscode/
+.idea/
+
+# Temporary / backup files
+
+*.bak*
+*.tmp
+*~
+*.swp
+
+# Operating system files
+
+.DS_Store
+Thumbs.db
+smart_greenhouse_esp32/smart_greenhouse_esp32_testing.ino/
+smart_greenhouse_esp32/smart_greenhouse_esp32_testing.ino/
