@@ -3,14 +3,14 @@
 #include <DHTesp.h>
 
 
-// --- Định nghĩa chân (Pinout) ---
-#define pinDATA 32     // Cảm biến DHT22
-#define SOL_H 33       // Cảm biến Độ ẩm đất
-#define PR 35          // Cảm biến Ánh sáng
-#define LED_B 21       // Đèn
-#define PUMP 18        // Máy bơm
-#define VENT 23        // Quạt
-#define HUMIDIFIER 19  // Phun sương (Chính là cái HUMID bạn bị lỗi)
+// --- (Pinout) ---
+#define pinDATA 32     // DHT22
+#define SOL_H 33       // soil sénsor
+#define PR 35          // light sensor
+#define LED_B 21       // LED
+#define PUMP 18        // pump
+#define VENT 23        // fan
+#define HUMIDIFIER 19  // Mist
 
 DHTesp dht;
 
