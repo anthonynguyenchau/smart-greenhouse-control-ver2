@@ -251,6 +251,10 @@ smart_greenhouse_esp32/
 
 The firmware handles sensor acquisition, MQTT communication, and actuator interfacing.
 
+Wi-Fi credentials are kept out of the repository. Before uploading, copy
+`smart_greenhouse_esp32/secrets.example.h` to `secrets.h` in the same folder and fill in your
+network name and password. `secrets.h` is listed in `.gitignore`.
+
 ## MATLAB Model
 
 A MATLAB implementation used for control-system analysis and simulation is provided as:
