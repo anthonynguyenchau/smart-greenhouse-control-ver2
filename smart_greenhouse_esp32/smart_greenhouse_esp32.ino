@@ -50,8 +50,9 @@ uint8_t temprature_sens_read();
 #endif
 
 // WiFi + MQTT
-const char* ssid = "REDACTED";
-const char* password = "REDACTED";
+#include "secrets.h"  // copy secrets.example.h to secrets.h
+const char* ssid = WIFI_SSID;
+const char* password = WIFI_PASSWORD;
 const char* mqtt_server = "192.168.1.2";
 
 WiFiClient espClient;

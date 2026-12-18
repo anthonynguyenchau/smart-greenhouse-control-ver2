@@ -15,8 +15,9 @@
 DHTesp dht;
 
 // --- Thông tin mạng ---
-const char* ssid = "REDACTED";  
-const char* password = "REDACTED"; 
+#include "secrets.h"  // copy secrets.example.h to secrets.h
+const char* ssid = WIFI_SSID;
+const char* password = WIFI_PASSWORD;
 const char* mqtt_server = "test.mosquitto.org";
 const char* mqtt_id = "ESP32_GH_Final_V3"; 
 

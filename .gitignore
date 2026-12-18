@@ -8,6 +8,7 @@
 
 .env
 .env.*
+secrets.h
 
 # University reports / presentations
 
@@ -58,5 +59,3 @@ Screenshot 2024-10-16 162825.png
 
 .DS_Store
 Thumbs.db
-smart_greenhouse_esp32/smart_greenhouse_esp32_testing.ino/
-smart_greenhouse_esp32/smart_greenhouse_esp32_testing.ino/
